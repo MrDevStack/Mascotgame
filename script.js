@@ -1,4 +1,4 @@
-// Animated Login Form — Coding Stella
+
 
 const $ = (sel) => document.querySelector(sel);
 
